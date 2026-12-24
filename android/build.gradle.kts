@@ -72,7 +72,7 @@ kotlin {
 }
 
 dependencies {
-    implementation("com.google.android.play:integrity:1.5.0")
+    implementation("com.google.android.play:integrity:1.7.0")
     testImplementation("org.jetbrains.kotlin:kotlin-test")
     testImplementation("org.mockito:mockito-core:5.0.0")
 }
